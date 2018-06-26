@@ -25,9 +25,12 @@ Clone or download the atat-stack repo in order to get local development set up. 
 * Install [Docker](https://docs.docker.com/install/)
 * Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
 * Install [Node](https://nodejs.org/en/)
+* Install [Postgresql](https://www.postgresql.org/) (via homebrew)
 * Install Python 3
 * Install pip (make sure your pip is working and up to date)
-* Install [Postgresql](https://www.postgresql.org/)
 
-
-
+## Step 3 - Scripts
+ATAT repositories follow the same script structure.
+* `script/setup` - runs the commands that are useful for setup
+* `script/server` - runs the commands that will serve up the application
+* `script/update` - runs the commands that will install any new dependences after initial setup
