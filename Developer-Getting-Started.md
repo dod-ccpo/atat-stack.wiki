@@ -26,7 +26,7 @@ Clone or download the atat-stack repo in order to get local development set up. 
 * Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
 * Install [Node](https://nodejs.org/en/)
 * Install Python 3
-* Install pip (Make sure your pip is working and up to date)
+* Install pip (make sure your pip is working and up to date)
 * Install Postgres via homebrew
 
 
