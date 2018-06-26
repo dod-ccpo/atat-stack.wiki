@@ -17,6 +17,7 @@ The ATAT Stack is a microservices-oriented architecture.
 * **logz** - service
 * **atat-ansible** - devops orchestration configuration
 
+***
 # Getting Started
 ## Step 1
 Clone or download the [atat-stack](https://github.com/dod-ccpo/atat-stack) repo in order to get local development set up. Once you've set up this repo, you're able to contribute to all layers of the atat application stack.
@@ -25,7 +26,7 @@ Clone or download the [atat-stack](https://github.com/dod-ccpo/atat-stack) repo 
 * Install [Docker](https://docs.docker.com/install/)
 * Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
 * Install [Node](https://nodejs.org/en/)
-* Install [Postgresql](https://www.postgresql.org/) (via homebrew)
+* Install [Postgresql 9.4+](https://www.postgresql.org/) (via homebrew)
 * Install Python 3.6+
 * Install pip (make sure your pip is working and up to date)
 
@@ -36,5 +37,6 @@ ATAT repositories follow the same script structure.
 * `script/update` - runs the commands that will install any new dependences after initial application setup
 * `script/test` - runs the tests for the application
 
+***
 ### Debugging Setup
 When setting up the atat-stack repo, following the [scripts-to-rule-them-all](https://github.com/github/scripts-to-rule-them-all) convention, a `services` directory is auto-created with log files to help troubleshoot issues when it tries to activate services which are defined in `services.ini`.
