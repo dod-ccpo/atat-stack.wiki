@@ -31,7 +31,7 @@ Clone or download the atat-stack repo in order to get local development set up. 
 
 ## Step 3 - Scripts
 ATAT repositories follow the same script structure. 
-* `script/setup` - runs the commands that are useful for setup
+* `script/setup` - runs the commands that are useful for initial application setup
 * `script/server` - runs the commands that will serve up the application
-* `script/update` - runs the commands that will install any new dependences after initial setup
+* `script/update` - runs the commands that will install any new dependences after initial application setup
 * `script/test` - runs the tests for the application
