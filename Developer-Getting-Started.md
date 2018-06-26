@@ -32,7 +32,6 @@ Clone or download the [atat-stack](https://github.com/dod-ccpo/atat-stack) repo 
 ## Step 3 - Scripts
 ATAT repositories follow the same script structure. 
 * `script/setup` - runs the commands that are useful for initial application setup
-* `script/bootstrap` - runs commands that will install project dependencies and is called by `script/setup`
 * `script/server` - runs the commands that will serve up the application
 * `script/update` - runs the commands that will install any new dependences after initial application setup
 * `script/test` - runs the tests for the application
