@@ -19,14 +19,14 @@ The ATAT Stack is a microservices-oriented architecture.
 
 # Getting Started
 ## Step 1
-Clone or download the atat-stack repo in order to get local development set up. Once you've set up this repo, you're able to contribute to all layers of the atat application stack.
+Clone or download the [atat-stack](https://github.com/dod-ccpo/atat-stack) repo in order to get local development set up. Once you've set up this repo, you're able to contribute to all layers of the atat application stack.
 
 ## Step 2 - Environment Quick Start Setup
 * Install [Docker](https://docs.docker.com/install/)
 * Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
 * Install [Node](https://nodejs.org/en/)
 * Install [Postgresql](https://www.postgresql.org/) (via homebrew)
-* Install Python 3
+* Install Python 3.6+
 * Install pip (make sure your pip is working and up to date)
 
 ## Step 3 - Scripts
