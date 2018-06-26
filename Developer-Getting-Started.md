@@ -1,0 +1,31 @@
+To get started with the ATAT project, you will need to understand the following:
+
+# Application Architecture
+The ATAT Stack is a microservices-oriented architecture.
+
+## Frameworks
+* [Flask](http://flask.pocoo.org/)
+* [Tornado](http://www.tornadoweb.org/en/stable/)
+
+## Repository Descriptions
+* **atat-stack** - (this repo) helps runs frontend + services together for local development
+* **atst** - frontend application
+* **requests-queue** - service
+* **authid** - service
+* **fundz** - service
+* **authz** - service
+* **logz** - service
+* **atat-ansible** - orchestration configuration
+
+# Getting Started
+## Step 1
+Clone or download the atat-stack repo in order to get local development set up. Once you've set up this repo, you're able to contribute to all layers of the atat application stack.
+
+## Step 2 - Environment Setup
+* Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
+* Install Python 3
+* Install pip (Make sure your pip is working and up to date)
+* Install [Node](https://nodejs.org/en/)
+* Install Postgres via homebrew
+
+
