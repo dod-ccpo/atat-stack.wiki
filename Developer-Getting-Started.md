@@ -32,6 +32,10 @@ Clone or download the [atat-stack](https://github.com/dod-ccpo/atat-stack) repo 
 ## Step 3 - Scripts
 ATAT repositories follow the same script structure. 
 * `script/setup` - runs the commands that are useful for initial application setup
+* `script/bootstrap` - runs commands that will install project dependencies and is called by `script/setup`
 * `script/server` - runs the commands that will serve up the application
 * `script/update` - runs the commands that will install any new dependences after initial application setup
 * `script/test` - runs the tests for the application
+
+### Debugging Setup
+When setting up the atat-stack repo, following the [scripts-to-rule-them-all](https://github.com/github/scripts-to-rule-them-all) convention, a `services` directory is auto-created with log files to help troubleshoot issues when it tries to activate services which are defined in `services.ini`.
