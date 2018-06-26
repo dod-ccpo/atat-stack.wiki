@@ -21,7 +21,7 @@ The ATAT Stack is a microservices-oriented architecture.
 ## Step 1
 Clone or download the [atat-stack](https://github.com/dod-ccpo/atat-stack) repo in order to get local development set up. Once you've set up this repo, you're able to contribute to all layers of the atat application stack.
 
-## Step 2 - Environment Quick Start Setup
+## Step 2 - Environment QuickStart Setup
 * Install [Docker](https://docs.docker.com/install/)
 * Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
 * Install [Node](https://nodejs.org/en/)
