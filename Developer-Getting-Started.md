@@ -1,4 +1,4 @@
-To get started with the ATAT project, you will need to understand the following:
+To get started with the ATAT project, you will need to understand the following concepts.
 
 # Application Architecture
 The ATAT Stack is a microservices-oriented architecture.
@@ -22,10 +22,12 @@ The ATAT Stack is a microservices-oriented architecture.
 Clone or download the atat-stack repo in order to get local development set up. Once you've set up this repo, you're able to contribute to all layers of the atat application stack.
 
 ## Step 2 - Environment Setup
+* Install [Docker](https://docs.docker.com/install/)
 * Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
+* Install [Node](https://nodejs.org/en/)
 * Install Python 3
 * Install pip (Make sure your pip is working and up to date)
-* Install [Node](https://nodejs.org/en/)
 * Install Postgres via homebrew
+
 
 
