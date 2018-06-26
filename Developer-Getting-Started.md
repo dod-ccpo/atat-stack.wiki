@@ -12,16 +12,16 @@ The ATAT Stack is a microservices-oriented architecture.
 * **atst** - frontend application
 * **requests-queue** - service
 * **authid** - service
-* **fundz** - service
 * **authz** - service
+* **fundz** - service
 * **logz** - service
-* **atat-ansible** - orchestration configuration
+* **atat-ansible** - devops orchestration configuration
 
 # Getting Started
 ## Step 1
 Clone or download the atat-stack repo in order to get local development set up. Once you've set up this repo, you're able to contribute to all layers of the atat application stack.
 
-## Step 2 - Environment Setup
+## Step 2 - Environment Quick Start Setup
 * Install [Docker](https://docs.docker.com/install/)
 * Install [Homebrew](https://brew.sh/) (as necessary to install other dependencies)
 * Install [Node](https://nodejs.org/en/)
@@ -30,7 +30,8 @@ Clone or download the atat-stack repo in order to get local development set up. 
 * Install pip (make sure your pip is working and up to date)
 
 ## Step 3 - Scripts
-ATAT repositories follow the same script structure.
+ATAT repositories follow the same script structure. 
 * `script/setup` - runs the commands that are useful for setup
 * `script/server` - runs the commands that will serve up the application
 * `script/update` - runs the commands that will install any new dependences after initial setup
+* `script/test` - runs the tests for the application
