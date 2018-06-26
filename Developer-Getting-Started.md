@@ -40,14 +40,19 @@ ATAT repositories follow the same script structure per the [scripts-to-rule-them
 ## Step 4 - Contributing
 To contribute to a specific service/application, code should be committed to their corresponding repository. Not the *atat-stack* repo. Each repo has additional getting started commands which can be seen in their corresponding README.
 
+
 ***
 ### Debugging Setup
 When setting up the atat-stack repo, a `services` directory is auto-created with log files to help troubleshoot issues when it tries to activate services which are defined in `services.ini`.
 * Possible Issue #1 - permissions. Make sure permissions for the folders are correct for npm, node_modules, python, etc.
 * Possible Issue #2 - forgetting to create a superuser for postgres
-* Possible Issue #3 - making sure the ports are available. atat-stack currently uses port 8000-8004 as defined in `base.ini`
-    atst                  8000
-    authnid               8001
-    authz                 8002
-    requests-queue        8003
-    fundz                 8004
+* Possible Issue #3 - making sure the ports are available. atat-stack currently uses port 8000-8004 as defined in each repos' `base.ini` configuration
+
+```
+Ports
+- atst                  8000
+- authnid               8001
+- authz                 8002
+- requests-queue        8003
+- fundz                 8004
+```
