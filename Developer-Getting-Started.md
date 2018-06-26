@@ -37,6 +37,10 @@ ATAT repositories follow the same script structure.
 * `script/update` - runs the commands that will install any new dependences after initial application setup
 * `script/test` - runs the tests for the application
 
+## Step 4 - Contributing
+To contribute to a specific service/application, code should be committed to their corresponding repository. Not the *atat-stack* repo. Each repo has additional getting started commands which can be seen in their corresponding README.
+
 ***
 ### Debugging Setup
 When setting up the atat-stack repo, following the [scripts-to-rule-them-all](https://github.com/github/scripts-to-rule-them-all) convention, a `services` directory is auto-created with log files to help troubleshoot issues when it tries to activate services which are defined in `services.ini`.
+
