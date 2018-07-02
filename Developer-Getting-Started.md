@@ -16,6 +16,7 @@ The ATAT Stack is a microservices-oriented architecture.
 * **fundz** - service
 * **logz** - service
 * **atat-ansible** - devops orchestration configuration
+* **atat-app-builder** - helps with creating base docker images
 
 ***
 # Getting Started
